@@ -17,7 +17,7 @@ Read [`problem_statement.md`](./problem_statement.md) for the complete challenge
 Clone the repository and open it at the root.
 
 ```bash
-git clone https://github.com/interviewstreet/hackerrank-orchestrate-december26.git
+git clone https://github.com/hackerrank-orchestrate-december26.git
 cd hackerrank-orchestrate-december26
 ```
 
