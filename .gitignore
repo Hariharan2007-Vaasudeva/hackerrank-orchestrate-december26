@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+output.csv
+code/.case_results/
+code/model_usage.jsonl
+code/agent_traces.jsonl
+dataset/_creative_cache/
+code.zip
+chat_transcript.zip
+agent-trace.zip
+agent-trace/
+log.txt
+submission-stage/
